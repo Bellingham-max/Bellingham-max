@@ -6,4 +6,4 @@
   <img src="./assets/pwn-100days.jpg" height="190" alt="pwn-100days" />
 </p>
 
-<p align="center"><b>B通压了</b><br /><b>野狗猎手</b></p>
+<p align="center"><b>野狗猎手</b></p>
